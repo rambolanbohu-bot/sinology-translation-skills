@@ -1,0 +1,5 @@
+interface:
+  display_name: STE Master
+  short_description: Plan evidence-grounded Chinese-to-English scholarly sinology book translation, coordinate chapter context
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg

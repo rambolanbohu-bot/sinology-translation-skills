@@ -1,0 +1,5 @@
+interface:
+  display_name: STE Glossary
+  short_description: Create and reconcile evidence-backed Chinese-English scholarly terminology with source IDs, contextual se
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg

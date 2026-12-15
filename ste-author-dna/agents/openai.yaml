@@ -1,0 +1,5 @@
+interface:
+  display_name: STE Author DNA
+  short_description: Extract evidence-backed author style profiles for scholarly Chinese-to-English translation, distinguishin
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg

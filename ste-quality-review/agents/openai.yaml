@@ -1,0 +1,5 @@
+interface:
+  display_name: STE Quality Review
+  short_description: Review Chinese-to-English scholarly translations against sources and evidence, documenting defects in mea
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
